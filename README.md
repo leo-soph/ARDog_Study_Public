@@ -5,7 +5,7 @@ Data, code, and materials for an exploratory study with children and adolescents
 ## Titel
 ARDog – The influence of personalization and physical embedding on the user experience of an AR dog among children and adolescents
 
-> **Status (December 2026):** Data collection is ongoing. It started on 4 December 2026 and is planned to run until 8 March 2027. The study was preregistered on OSF on 2 December 2026 (https://osf.io/xwqmb) and has ethics approval (see [Ethics and data protection](#ethics-and-data-protection)).
+> **Status (December 2026):** Data collection is ongoing. It started on 4 December 2026 and is planned to run until March 2027. The study was preregistered on OSF on 2 December 2026 (https://osf.io/xwqmb) and has ethics approval (see [Ethics and data protection](#ethics-and-data-protection)).
 >
 > Analysis scripts, the randomization code, and the datasets are not yet available in this repository. They will be made available later, around the publication of the results, which is planned for autumn 2027.
 
