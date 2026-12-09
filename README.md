@@ -161,4 +161,5 @@ Allocation uses a web application (R/Shiny) with block randomization within two 
 
 ## Contact
 
-[Schreiner Leonie, leonie.schreiner@unilu.ch, University of Lucerne]
+Schreiner Leonie, leonie.schreiner@unilu.ch, https://orcid.org/0009-0005-5063-7338
+University of Lucerne
