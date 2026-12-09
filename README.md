@@ -5,7 +5,9 @@ Data, code, and materials for an exploratory study with children and adolescents
 ## Titel
 ARDog – The influence of personalization and physical embedding on the user experience of an AR dog among children and adolescents
 
-> **Status:** data collection ongoing: Recruitment ends March 2027; Preregistration: https://osf.io/xwqmb
+> **Status (December 2026):** Data collection is ongoing. It started on 4 December 2026 and is planned to run until 8 March 2027. The study was preregistered on OSF on 2 December 2026 (https://osf.io/xwqmb) and has ethics approval (see [Ethics and data protection](#ethics-and-data-protection)).
+>
+> Analysis scripts, the randomization code, and the datasets are not yet available in this repository. They will be made available later, around the publication of the results, which is planned for autumn 2027.
 
 ## Keywords
 - Augmented Reality
@@ -14,20 +16,6 @@ ARDog – The influence of personalization and physical embedding on the user ex
 - children
 - dog
 - adolescents
-
-
-## Contents
-- [Study overview](#study-overview)
-- [Conditions](#conditions)
-- [Measures](#measures)
-- [Repository structure](#repository-structure)
-- [Data](#data)
-- [Reproducing the analysis](#reproducing-the-analysis)
-- [Randomization](#randomization)
-- [Ethics and data protection](#ethics-and-data-protection)
-- [License](#license)
-- [Citation](#citation)
-- [Contact](#contact)
 
 
 ## Abstract
@@ -56,13 +44,6 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 - [Citation](#citation)
 - [Contact](#contact)
 
-<<<<<<< HEAD
-
-
-
-
-=======
->>>>>>> b0235ad509abe9b60ee7bdab25d0da1889656e00
 ## Study overview
 
 - **Design:** randomized 2 × 2 factorial between-subjects design (personalization × dog bed)
@@ -119,7 +100,7 @@ Item wording is available in [`01_docs/materials/`](01_docs/materials/).
 
 ## Data
 
-The quantitative data are published in **pseudonymized form**.
+The quantitative data will be published in **pseudonymized form** once data collection and analysis are complete (planned for autumn 2027, around the publication of the results). They are not yet included in this repository.
 
 **Not included:**
 - Date of birth
@@ -140,6 +121,8 @@ Participants are identified by a study ID that links to the allocation log. Vari
 
 ## Reproducing the analysis
 
+The analysis scripts will be added to this repository together with the data (planned for autumn 2027). The steps below describe how the analysis can be reproduced once they are available.
+
 Requirements: R [version] and the packages recorded in `renv.lock`.
 
 ```r
@@ -158,7 +141,7 @@ The models (core model and sensitivity models with experimenter, covariates, rob
 
 ## Randomization
 
-Allocation uses a web application (R/Shiny) with block randomization within two age blocks (11 to 13 and 14 to 16 years), with randomly chosen block sizes of 8, 12, or 16 (only 8 toward the end). Allocation runs continuously across all experimenters. The experimenter sees the condition only after entering the study ID and age. The code is in [`02_ARDog_App/`](02_ARDog_App/) and will be published once recruitment has ended.
+Allocation uses a web application (R/Shiny) with block randomization within two age blocks (11 to 13 and 14 to 16 years), with randomly chosen block sizes of 8, 12, or 16 (only 8 toward the end). Allocation runs continuously across all experimenters. The experimenter sees the condition only after entering the study ID and age. The code is in [`02_ARDog_App/`](02_ARDog_App/) and will be made available together with the analysis scripts.
 
 ## Ethics and data protection
 
