@@ -1,5 +1,5 @@
 # AR Dog: Personalization and Physical Embedding
-Test Public -
+
 Data, code, and materials for an exploratory study with children and adolescents (ages 11 to 16) on the use of an AR dog. The study examines how the **personalizability** of the AR dog and its **physical embedding** (a dog bed) affect user experience, attachment, and affect.
 
 ## Titel
@@ -75,19 +75,21 @@ The full analysis plan is in [`01_docs/AnalysisPlan.pdf`](01_docs/AnalysisPlan.p
 | Manipulation check | Experimenter rating (2 items) | after the session |
 | Demographics | Questionnaire (age, gender, pets, experience with dogs and technology, etc.) | before the interaction |
 
-Item wording is available in [`01_docs/materials/`](01_docs/materials/).
+The item wording of all questionnaires, the manipulation check and the interview guide is documented in `01_docs/materials/Items.md`. Because of the rights to the instruments, this file is not part of the public repository; it is available from the authors on request.
 
 ## Repository structure
 
 ```
 .
-├── README.md / README_en.md
+├── README.md / 
 ├── ARDog_R.Rproj
 ├── renv/ · renv.lock · .Rprofile      # R environment (do not edit)
 ├── 01_docs/
 │   ├── AnalysisPlan.pdf               # preregistered analysis plan
-│   ├── Codebook.md                    # variable descriptions
-│   └── materials/                     # questionnaires, interview guide, instructions
+│   └── materials/
+│       ├── Codebook.md                # variable descriptions
+│       ├── Deviations.md              # deviations from the preregistration (generated)
+│       └── Items.md                   # item wording and interview guide (not public)
 ├── 02_ARDog_Random/                   # R/Shiny allocation application
 ├── 03_data/
 │   ├── rohdaten/                      # not published (see Data section)
@@ -109,7 +111,7 @@ The quantitative data will be published in **pseudonymized form** once data coll
 - Experimenter initials (replaced by an anonymous code)
 - Interview recordings, transcripts, and drawings
 
-Participants are identified by a study ID that links to the allocation log. Variables are described in the [codebook](01_docs/Codebook.md). Exclusion codes in the recruitment list:
+Participants are identified by a study ID that links to the allocation log. Variables are described in the [codebook](01_docs/materials/Codebook.md). Exclusion codes in the recruitment list:
 
 | Code | Reason |
 |------|--------|
@@ -137,11 +139,11 @@ source("04_analysis/02_Analysis_ARDog.R")
 
 Without access to the raw data, you can run `02_Analysis_ARDog.R` directly on the dataset in `03_data/daten/`.
 
-The models (core model and sensitivity models with experimenter, covariates, robust methods, and multiple imputation) are described in the analysis plan. Deviations from the plan are justified and documented in [`01_docs/Deviations.md`](01_docs/Deviations.md).
+The models (core model and sensitivity models with experimenter, covariates, robust methods, and multiple imputation) are described in the analysis plan. Deviations from the plan are justified and documented in [`01_docs/materials/Deviations.md`](01_docs/materials/Deviations.md); this file is generated automatically from the deviation log `04_analysis/Abweichungsprotokoll.xlsx` whenever the report `04_analysis/03_Bericht_Manuskript.qmd` is rendered.
 
 ## Randomization
 
-Allocation uses a web application (R/Shiny) with block randomization within two age blocks (11 to 13 and 14 to 16 years), with randomly chosen block sizes of 8, 12, or 16 (only 8 toward the end). Allocation runs continuously across all experimenters. The experimenter sees the condition only after entering the study ID and age. The code is in [`02_ARDog_App/`](02_ARDog_App/) and will be made available together with the analysis scripts.
+Allocation uses a web application (R/Shiny) with block randomization within two age blocks (11 to 13 and 14 to 16 years), with randomly chosen block sizes of 8, 12, or 16 (only 8 toward the end). Allocation runs continuously across all experimenters. The experimenter sees the condition only after entering the study ID and age. The code is in [`02_ARDog_Random/`](02_ARDog_Random/) and will be made available together with the analysis scripts.
 
 ## Ethics and data protection
 
@@ -152,12 +154,12 @@ Allocation uses a web application (R/Shiny) with block randomization within two 
 
 ## License
 
-- Code: [license, e.g., MIT]
-- Data and materials: [license, e.g., CC BY 4.0]
+- Code: CC BY 4.0
+- Data and materials: CC BY 4.0
 
 ## Citation
 
-[Authors] ([year]). *AR Dog: Personalization and Physical Embedding* [dataset and code]. OSF/GitHub. [DOI or URL]
+[Schreiner, L., Hediger, K.] ([year]). *AR Dog: Personalization and Physical Embedding* [dataset and code]. (https://osf.io/xwqmb)/GitHub. [DOI or URL]
 
 ## Contact
 
